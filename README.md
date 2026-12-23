@@ -36,4 +36,4 @@ Build it natively (`daomai build -o app.exe app.tg`): this cost is very slow und
 | `hmac_pbkdf2` | HMAC-SHA256 and PBKDF2 | [scrypt, PBKDF2, HMAC](yescrypt/docs/scrypt-pbkdf2.md) |
 | `yescrypt_mcf_params`, `romix_rw`, `pwxform`, `salsa20` | building blocks | [Building blocks](yescrypt/docs/internals.md) |
 
-Full index: [yescrypt/docs/README.md](yescrypt/docs/README.md). Licence: MIT or Apache-2.0.
+Full index: [yescrypt/docs/README.md](yescrypt/docs/README.md). Licence: MIT or Apache-2.0; upstream notice in [LICENSE-UPSTREAM](yescrypt/LICENSE-UPSTREAM).
