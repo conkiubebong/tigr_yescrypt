@@ -4,8 +4,17 @@
   "summary": "Create and verify yescrypt $y$ password hashes as used in Linux /etc/shadow; derive keys with yescrypt, scrypt or PBKDF2-HMAC-SHA256; single lane only.",
   "domain": "crypto",
   "use_when": "Use it to hash or verify passwords and derive keys from passwords; it is deliberately slow and memory-hard.",
-  "keywords": ["yescrypt", "scrypt", "pbkdf2", "password hash", "kdf", "shadow", "$y$", "key derivation"],
-  "latest": "v0.3.0",
+  "keywords": [
+    "yescrypt",
+    "scrypt",
+    "pbkdf2",
+    "password hash",
+    "kdf",
+    "shadow",
+    "$y$",
+    "key derivation"
+  ],
+  "latest": "v0.3.1",
   "versions": {
     "v0.1.2": {
       "dependencies": {
@@ -28,6 +37,14 @@
       "url": "https://github.com/conkiubebong/tigr_yescrypt/releases/download/v0.3.0/tigr_yescrypt-v0.3.0.zip",
       "sha256": "c3d8ab91dc793dff25486bec487eb2e906f5e220ec3adba8b6eeaf29c640c976",
       "date": "2026-12-15",
+      "dependencies": {
+        "tigr_sha256": "v0.4.0"
+      }
+    },
+    "v0.3.1": {
+      "url": "https://github.com/conkiubebong/tigr_yescrypt/releases/download/v0.3.1/tigr_yescrypt-v0.3.1.zip",
+      "sha256": "e8ee99641e1740b88455b564900e0b90706994d41b936a13b306cb1fc93b6258",
+      "date": "2026-12-24",
       "dependencies": {
         "tigr_sha256": "v0.4.0"
       }
